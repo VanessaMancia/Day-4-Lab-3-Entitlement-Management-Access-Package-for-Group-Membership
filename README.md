@@ -164,7 +164,7 @@ Removed the temporary Catalog creator delegation.
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/17-delegation-removed.png" width="750" alt="Delegation removed">
+  <img width="749" height="254" alt="image" src="https://github.com/user-attachments/assets/ca96c9bc-ffc7-46ca-add5-8dece0503d09" />
   <br><em>Figure 3.17 — Temporary Catalog creator delegation removed.</em>
 </p>
 
