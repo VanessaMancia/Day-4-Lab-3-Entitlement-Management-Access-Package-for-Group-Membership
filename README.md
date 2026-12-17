@@ -67,7 +67,7 @@ As the participant (Helpdesk): **Catalogs → New catalog**: SC300-Lab-Catalog, 
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/03-catalog-resource.png" width="750" alt="Catalog resource">
+  <img width="664" height="199" alt="image" src="https://github.com/user-attachments/assets/50b4b146-0ed8-4773-a5ba-b582bc0a42c8" />
   <br><em>Figure 3.3 — One security group resource in the catalog.</em>
 </p>
 
