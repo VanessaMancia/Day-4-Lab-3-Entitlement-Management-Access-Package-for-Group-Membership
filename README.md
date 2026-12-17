@@ -31,6 +31,12 @@ group adds with governed, auditable, time-bound access.
 Recorded SC300-Lab-Access members and owners before changes and confirmed no other lab object
 depends on the participant's direct membership.
 
+**Dependency check (read-only):**
+- **SC300-Lab-SAML-Toolkit** (enterprise app): assigned to the participant **user** directly, not the group.
+- **SC300-Lab-CA-MFA** (Conditional Access, Report-only): includes 1 user; excludes 1 user, 0 groups,
+  1 role. It does not reference SC300-Lab-Access.
+- **Result:** Temporarily removing the participant's direct membership in Step 6 affects no other lab object.
+
 <p align="center">
   <img width="740" height="284" alt="image" src="https://github.com/user-attachments/assets/031914b8-ab6b-4bd4-9642-5091492a2e8f" />
   <br><em>Figure 3.0a — Baseline: one direct member (participant).</em>
