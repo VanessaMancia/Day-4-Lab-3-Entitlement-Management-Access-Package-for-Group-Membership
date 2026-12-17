@@ -129,17 +129,17 @@ Removed only the participant's **direct membership** (kept ownership). Group sho
 Request history reached **Delivered**; the participant reappeared as a group member.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/11-request-justification.png" width="750" alt="Request">
+  <img width="711" height="394" alt="image" src="https://github.com/user-attachments/assets/7ae3f17e-2943-4653-a9f3-856de5551518" />
   <br><em>Figure 3.11 — Request with business justification.</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/12-request-delivered.png" width="750" alt="Delivered">
+  <img width="846" height="191" alt="image" src="https://github.com/user-attachments/assets/bacdea18-b6ab-4ca8-b720-347f7056dccf" />
   <br><em>Figure 3.12 — Request history: Delivered.</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/13-member-after-delivery.png" width="750" alt="Member after delivery">
+  <img width="721" height="198" alt="image" src="https://github.com/user-attachments/assets/7cdaf8af-4b95-441d-941d-cd004ee43e45" />
   <br><em>Figure 3.13 — Group membership provisioned by the access package.</em>
 </p>
 
