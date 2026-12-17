@@ -105,12 +105,12 @@ assignment emails disabled.
 Lifecycle: **1 day**, no custom timeline, no extensions, no access reviews. Review + create.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/08-lifecycle-one-day.png" width="750" alt="Lifecycle">
-  <br><em>Figure 3.8 — Assignments expire after one day.</em>
+  <img width="415" height="292" alt="image" src="https://github.com/user-attachments/assets/333054d3-086b-4cb0-adee-d3ebce369e8c" />
+  <br><em>Figure 3.8 — Assignments expire after one day; no custom timeline, no extensions, no access reviews.</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/09-review-before-create.png" width="750" alt="Review + create">
+  <img width="582" height="625" alt="image" src="https://github.com/user-attachments/assets/975b872b-8016-415c-b1a8-5bc71ee053fd" />
   <br><em>Figure 3.9 — Final review before Create.</em>
 </p>
 
