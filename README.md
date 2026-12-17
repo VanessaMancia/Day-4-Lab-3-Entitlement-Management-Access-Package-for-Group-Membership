@@ -149,17 +149,17 @@ Removed the Delivered assignment → group empty again. Re-added the participant
 Removed the temporary Catalog creator delegation. 
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/14-assignment-removed.png" width="750" alt="Assignment removed">
+  <img width="697" height="222" alt="image" src="https://github.com/user-attachments/assets/38914904-7ed3-4212-a96f-03a0aff4695d" />
   <br><em>Figure 3.14 — No active package assignment.</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/15-group-empty-after-removal.png" width="750" alt="Deprovisioned">
+  <img width="710" height="215" alt="image" src="https://github.com/user-attachments/assets/9c85ce03-6657-45a7-82a9-00fe6bc87d02" />
   <br><em>Figure 3.15 — Membership removed by deprovisioning.</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/16-membership-restored.png" width="750" alt="Restored">
+  <img width="718" height="205" alt="image" src="https://github.com/user-attachments/assets/1c88798a-a92c-466b-8604-50ae6d7598a5" />
   <br><em>Figure 3.16 — Original direct membership restored; ownership retained.</em>
 </p>
 
