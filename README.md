@@ -58,7 +58,7 @@ depends on the participant's direct membership.
 
 ### Step 2 — Create the internal catalog and add the group
 
-As the participant: **Catalogs → New catalog**: SC300-Lab-Catalog, enabled for users = Yes, external users = No.
+As the participant (Helpdesk): **Catalogs → New catalog**: SC300-Lab-Catalog, enabled for users = Yes, external users = No.
 **Resources → Add resources → Groups and Teams** → SC300-Lab-Access only.
 
 <p align="center">
