@@ -76,12 +76,12 @@ As the participant (Helpdesk): **Catalogs → New catalog**: SC300-Lab-Catalog, 
 **Access packages → New access package**: SC300-Lab-Access-Package; resource role = **Member** (not Owner).
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/04-package-basics.png" width="750" alt="Package basics">
+ <img width="1009" height="420" alt="image" src="https://github.com/user-attachments/assets/3569dd7b-b4f6-40af-b222-529ae8eafdb7" />
   <br><em>Figure 3.4 — Access package basics.</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/05-resource-role-member.png" width="750" alt="Member role">
+  <img width="712" height="178" alt="image" src="https://github.com/user-attachments/assets/bb834722-577b-4fe2-a278-2e387e60a56d" />
   <br><em>Figure 3.5 — Group resource with Member role.</em>
 </p>
 
