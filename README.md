@@ -119,7 +119,7 @@ Lifecycle: **1 day**, no custom timeline, no extensions, no access reviews. Revi
 Removed only the participant's **direct membership** (kept ownership). Group showed 0 members.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/10-group-empty-before-request.png" width="750" alt="Empty group">
+  <img width="725" height="202" alt="image" src="https://github.com/user-attachments/assets/81f56861-9115-4c0e-a32c-fda8c081c37d" />
   <br><em>Figure 3.10 — Group empty before the request.</em>
 </p>
 
