@@ -32,8 +32,13 @@ Recorded SC300-Lab-Access members and owners before changes and confirmed no oth
 depends on the participant's direct membership.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/00-baseline-members-owners.png" width="750" alt="Baseline">
-  <br><em>Figure 3.0 — Baseline: one direct member, participant as owner.</em>
+  <img width="740" height="284" alt="image" src="https://github.com/user-attachments/assets/031914b8-ab6b-4bd4-9642-5091492a2e8f" />
+  <br><em>Figure 3.0a — Baseline: one direct member (participant).</em>
+</p>
+
+<p align="center">
+  <img width="749" height="269" alt="image" src="https://github.com/user-attachments/assets/959307fa-9f07-47b4-b8aa-6d19e79ec647" />
+  <br><em>Figure 3.0b — Baseline: participant is the group owner.</em>
 </p>
 
 ### Step 1 — Delegate catalog creation
