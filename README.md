@@ -1,1 +1,183 @@
-# Day-4-Lab-3-Entitlement-Management-Access-Package-for-Group-Membership
+# Day 4 · Lab 3 — Entitlement Management: Access Package for Group Membership
+
+> **Status:** In progress · **Date:** <YYYY-MM-DD> · **Course:** CyberAndChill SC-300 Hands-On Bootcamp
+
+## Objective
+
+Delegate catalog creation to one P2-licensed user, have that user build an internal catalog and an
+access package for membership in a lab security group, request the package through My Access, verify
+delivery (group membership appears), remove the assignment (membership disappears), and restore the
+original baseline.
+
+## Why this matters
+
+Access packages automate joiner/mover/leaver access: users request a bundle of resources, policy
+decides who can request, whether approval is needed, and when access expires. This replaces ad-hoc
+group adds with governed, auditable, time-bound access.
+
+## Environment (sanitized)
+
+- **Tenant:** Nonproduction lab tenant (tenant ID redacted)
+- **Licensing:** Microsoft Entra ID P2 (trial), one seat assigned, to the participant only
+- **Delegating account:** <Personal Global Administrator / SC300-Lab-Admin with temporary Identity Governance Administrator>
+- **Participant:** SC300-Lab-Helpdesk (catalog creator, catalog owner, package configurer, requester)
+- **Resource:** SC300-Lab-Access (security group; participant is owner and original sole direct member)
+- **Not used (Governance-only):** on-behalf-of requests, Verified IDs, custom extensions, auto-assignment policies
+
+## Walkthrough
+
+### Step 0 — Baseline and dependency check
+
+Recorded SC300-Lab-Access members and owners before changes and confirmed no other lab object
+depends on the participant's direct membership.
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/00-baseline-members-owners.png" width="750" alt="Baseline">
+  <br><em>Figure 3.0 — Baseline: one direct member, participant as owner.</em>
+</p>
+
+### Step 1 — Delegate catalog creation
+
+**ID Governance → Entitlement management → Roles and administrators → Catalog creator → Add** (participant only).
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/01-catalog-creator-delegation.png" width="750" alt="Catalog creator">
+  <br><em>Figure 3.1 — Participant delegated as Catalog creator (not a tenant-wide admin role).</em>
+</p>
+
+### Step 2 — Create the internal catalog and add the group
+
+As the participant: **Catalogs → New catalog**: SC300-Lab-Catalog, enabled for users = Yes, external users = No.
+**Resources → Add resources → Groups and Teams** → SC300-Lab-Access only.
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/02-create-catalog.png" width="750" alt="New catalog">
+  <br><em>Figure 3.2 — Internal-only catalog.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/03-catalog-resource.png" width="750" alt="Catalog resource">
+  <br><em>Figure 3.3 — One security group resource in the catalog.</em>
+</p>
+
+### Step 3 — Define the access package and resource role
+
+**Access packages → New access package**: SC300-Lab-Access-Package; resource role = **Member** (not Owner).
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/04-package-basics.png" width="750" alt="Package basics">
+  <br><em>Figure 3.4 — Access package basics.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/05-resource-role-member.png" width="750" alt="Member role">
+  <br><em>Figure 3.5 — Group resource with Member role.</em>
+</p>
+
+### Step 4 — Limit requests
+
+Specific users and groups → participant only; Self enabled; justification required; **no approval**;
+assignment emails disabled.
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/06-requests-one-user.png" width="750" alt="One requester">
+  <br><em>Figure 3.6 — One internal requester.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/07-justification-no-approval.png" width="750" alt="Justification, no approval">
+  <br><em>Figure 3.7 — Justification required; no approval stage.</em>
+</p>
+
+### Step 5 — Finite lifecycle and create
+
+Lifecycle: **1 day**, no custom timeline, no extensions, no access reviews. Review + create.
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/08-lifecycle-one-day.png" width="750" alt="Lifecycle">
+  <br><em>Figure 3.8 — Assignments expire after one day.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/09-review-before-create.png" width="750" alt="Review + create">
+  <br><em>Figure 3.9 — Final review before Create.</em>
+</p>
+
+### Step 6 — Make provisioning observable
+
+Removed only the participant's **direct membership** (kept ownership). Group showed 0 members.
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/10-group-empty-before-request.png" width="750" alt="Empty group">
+  <br><em>Figure 3.10 — Group empty before the request.</em>
+</p>
+
+### Step 7 — Request and verify delivery
+
+**My Access → Access packages → SC300-Lab-Access-Package → Request** with justification.
+Request history reached **Delivered**; the participant reappeared as a group member.
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/11-request-justification.png" width="750" alt="Request">
+  <br><em>Figure 3.11 — Request with business justification.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/12-request-delivered.png" width="750" alt="Delivered">
+  <br><em>Figure 3.12 — Request history: Delivered.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/13-member-after-delivery.png" width="750" alt="Member after delivery">
+  <br><em>Figure 3.13 — Group membership provisioned by the access package.</em>
+</p>
+
+### Step 8 — Remove the assignment and restore the baseline
+
+Removed the Delivered assignment → group empty again. Re-added the participant as the direct member.
+Removed the temporary Catalog creator delegation <and the temporary Identity Governance Administrator role, if used>.
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/14-assignment-removed.png" width="750" alt="Assignment removed">
+  <br><em>Figure 3.14 — No active package assignment.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/15-group-empty-after-removal.png" width="750" alt="Deprovisioned">
+  <br><em>Figure 3.15 — Membership removed by deprovisioning.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/16-membership-restored.png" width="750" alt="Restored">
+  <br><em>Figure 3.16 — Original direct membership restored; ownership retained.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/day-04/lab-03/17-delegation-removed.png" width="750" alt="Delegation removed">
+  <br><em>Figure 3.17 — Temporary Catalog creator delegation removed.</em>
+</p>
+
+## Verification
+
+- [ ] One licensed person configured and requested the basic internal package
+- [ ] Saved policy has one requester, no approval, and one-day expiry
+- [ ] Request reached Delivered and group membership appeared
+- [ ] Assignment removal removed that membership
+- [ ] Original direct membership and ownership restored; unrelated resources preserved
+- [ ] Temporary delegation (and any added admin role) removed
+- [ ] One-day automatic expiry: not waited out (NOT TESTED)
+
+## Cleanup
+
+- **Catalog / package / policy:** Kept for inspection; no active assignments
+- **Group:** Baseline restored on <YYYY-MM-DD>
+- **Delegation:** Catalog creator removed on <YYYY-MM-DD>
+
+## Lessons learned
+
+- 
+
+## Privacy note
+
+Tenant IDs, object IDs, request/correlation IDs, IP addresses, and full UPNs are blurred in all
+screenshots. No credentials, MFA codes, or tokens appear in this repository.
