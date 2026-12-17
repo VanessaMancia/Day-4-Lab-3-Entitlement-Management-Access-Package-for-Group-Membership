@@ -91,12 +91,12 @@ Specific users and groups → participant only; Self enabled; justification requ
 assignment emails disabled.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/06-requests-one-user.png" width="750" alt="One requester">
+  <img width="563" height="500" alt="image" src="https://github.com/user-attachments/assets/77305e3a-aff7-437c-8392-8de7fdd2169c" />
   <br><em>Figure 3.6 — One internal requester.</em>
 </p>
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/07-justification-no-approval.png" width="750" alt="Justification, no approval">
+  <img width="676" height="147" alt="image" src="https://github.com/user-attachments/assets/d086ca6d-115b-44f5-908c-e9c19460d2bc" />
   <br><em>Figure 3.7 — Justification required; no approval stage.</em>
 </p>
 
