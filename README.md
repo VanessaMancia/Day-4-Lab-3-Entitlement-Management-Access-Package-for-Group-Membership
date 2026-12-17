@@ -135,7 +135,7 @@ Request history reached **Delivered**; the participant reappeared as a group mem
 ### Step 8 — Remove the assignment and restore the baseline
 
 Removed the Delivered assignment → group empty again. Re-added the participant as the direct member.
-Removed the temporary Catalog creator delegation <and the temporary Identity Governance Administrator role, if used>.
+Removed the temporary Catalog creator delegation. 
 
 <p align="center">
   <img src="screenshots/day-04/lab-03/14-assignment-removed.png" width="750" alt="Assignment removed">
