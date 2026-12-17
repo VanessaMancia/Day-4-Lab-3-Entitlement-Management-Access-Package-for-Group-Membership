@@ -185,9 +185,13 @@ Removed the temporary Catalog creator delegation.
 - **Delegation:** Catalog creator removed on <YYYY-MM-DD>
 
 ## Lessons learned
-
-- 
-
+- Privileged Role Administrator manages directory roles and PIM, but not Entitlement Management;
+  delegating Catalog creator required Global Administrator (or Identity Governance Administrator).
+- Group ownership and catalog ownership are separate. Group ownership was needed to add the group
+  to the catalog; provisioning afterward is handled by the Entitlement Management service.
+- "Submitted" is not proof; Delivered plus an actual group membership change is.
+- Removing an access package assignment removes the access it provisioned.
+  
 ## Privacy note
 
 Tenant IDs, object IDs, request/correlation IDs, IP addresses, and full UPNs are blurred in all
