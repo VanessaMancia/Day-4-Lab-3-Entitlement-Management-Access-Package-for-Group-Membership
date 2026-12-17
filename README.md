@@ -52,7 +52,7 @@ depends on the participant's direct membership.
 **ID Governance → Entitlement management → Roles and administrators → Catalog creator → Add** (participant only).
 
 <p align="center">
-  <img width="743" height="218" alt="image" src="https://github.com/user-attachments/assets/468d7a3e-69e0-4dff-8a22-7363fcd4bf93" />
+  <img width="749" height="224" alt="image" src="https://github.com/user-attachments/assets/34d79c9c-8080-4354-863e-e38d450188e7" />
   <br><em>Figure 3.1 — Participant delegated as Catalog creator (not a tenant-wide admin role).</em>
 </p>
 
