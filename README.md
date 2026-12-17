@@ -62,8 +62,8 @@ As the participant (Helpdesk): **Catalogs → New catalog**: SC300-Lab-Catalog, 
 **Resources → Add resources → Groups and Teams** → SC300-Lab-Access only.
 
 <p align="center">
-  <img src="screenshots/day-04/lab-03/02-create-catalog.png" width="750" alt="New catalog">
-  <br><em>Figure 3.2 — Internal-only catalog.</em>
+  <img width="722" height="332" alt="image" src="https://github.com/user-attachments/assets/45144ae4-9d9c-4c93-ad0f-08f4a19f1959" />
+  <br><em>Figure 3.2 — Internal-only catalog: users can request, external users cannot.</em>
 </p>
 
 <p align="center">
